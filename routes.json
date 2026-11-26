@@ -54,7 +54,7 @@
       "name": "Cascais Route",
       "description": "The Cascais Route, inaugurated in 1889 and electrified in 1926, connects Lisbon to Cascais over approximately 25 km, following the northern bank of the Tagus estuary and the Atlantic coastline. This route is depicted as it was in 2001, crossing the municipalities of Lisbon, Oeiras and Cascais, running through urban landscapes, residential areas and locations with a long-standing seaside tradition as well as a wealth of landmarks. The route provides all the modern rolling stock necessary for the operation of timetables, and also the old GE locomotives and Belgian trainsets from 1926.",
       "author": {
-        "@type": "https://schema.org/Person",
+        "@type": "https://schema.org/Organization",
         "name": "CPVirtual team"
       },
       "image": "https://github.com/cpvirtual/OR_CPV_Cascais/raw/main/cascais.jpg",
